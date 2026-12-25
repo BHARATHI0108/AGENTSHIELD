@@ -1,0 +1,6 @@
+# Optional heavy ML / vector / Postgres / LLM integrations
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+psycopg2-binary>=2.9.9
+ollama>=0.3.0
+langgraph>=0.2.0
